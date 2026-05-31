@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hey there! 👋
 
-<!--
-**banhmichao1811/banhmichao1811** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm BanhMiChao, a Software Engineering student at FPT University based in Vietnam.
 
-Here are some ideas to get you started:
+I enjoy building backend systems, learning new technologies, and turning random ideas into real projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Right now, I'm mainly focusing on C#, ASP.NET, SQL, and modern web development.
+
+Most of my projects are related to backend development, database systems, and AI-assisted tools.
+
+I also enjoy exploring GitHub profiles, UI ideas, and aesthetic developer setups.
+
+### Fun Facts:
+
+- 💻 Currently learning ASP.NET & System Design
+- 🎧 Music while coding = best combo
+- 🎮 Gaming fan
+- 🌏 Learning English and Japanese
